@@ -1,0 +1,2328 @@
+/* ================= GENERAL ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Manrope', sans-serif;
+    background: #000;
+    color: #fff;
+}
+
+/* ================= HEADER ================= */
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #080808;
+    z-index: 1000;
+}
+
+.top {
+    height: 7vh;
+    padding: 0 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.icons span {
+    font-size: 1.1vw;
+    margin-right: 1vw;
+}
+
+.logo h1 {
+    font-size: 2.5vw;
+}
+
+.logo p {
+    font-size: 0.65vw;
+}
+
+nav {
+    gap: 3vw;
+    padding: 1vh 0;
+}
+
+nav a {
+    font-size: 0.9vw;
+}
+
+/* ================= ICONS ================= */
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 1.2vw;
+}
+
+.icons span,
+.icons label {
+    display: inline-block;
+    font-size: 1.3vw;
+    cursor: pointer;
+    color: #ffc6d8;
+    transition: .3s ease;
+}
+
+.icons span:hover,
+.icons label:hover {
+    color: #fff;
+    transform: scale(1.1);
+}
+
+/* ================= LOGO ================= */
+.logo {
+    text-align: center;
+    line-height: 1.1;
+}
+
+.logo h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.8vw;
+    font-weight: 600;
+    color: #ffc6d8;
+    letter-spacing: .15vw;
+}
+
+.logo p {
+    font-size: .7vw;
+    letter-spacing: .25vw;
+    text-transform: uppercase;
+    color: #ffc6d8;
+    margin-top: .5vh;
+}
+
+/* ================= SEARCH ================= */
+.search input {
+    width: 10vw;
+    height: 4vh;
+    border: none;
+    outline: none;
+    border-radius: 2vw;
+    padding: 0 1.2vw;
+    font-family: 'Manrope', sans-serif;
+    font-size: .8vw;
+    transition: .4s ease;
+}
+
+.search input:hover,
+.search input:focus {
+    width: 13vw;
+    box-shadow: 0 0 1vw #ffc6d8;
+}
+
+/* ================= NAVBAR ================= */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4%;
+    padding: 1.2% 0;
+    background: transparent;
+}
+
+nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffc6d8;
+    font-family: 'Manrope', sans-serif;
+    font-size: .9vw;
+    letter-spacing: .1vw;
+    transition: .3s ease;
+}
+
+nav a:hover {
+    color: #fff;
+    transform: translateY(-.3vh);
+}
+
+/* ================= ACCOUNT ================= */
+#account-toggle {
+    display: none;
+}
+
+.account-page {
+    display: none;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0, 0, 0, .85);
+    z-index: 2000;
+}
+
+#account-toggle:checked ~ .account-page {
+    display: block;
+}
+
+.account-box {
+    width: 36%;
+    max-width: 90%;
+    background: #111;
+    padding: 4%;
+    border-radius: 2vw;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.account-box h2 {
+    font-family: 'Cinzel', serif;
+    color: #ffc6d8;
+    margin-bottom: 7%;
+}
+
+.account-box input {
+    width: 100%;
+    min-height: 5vh;
+    margin-bottom: 4%;
+    border: none;
+    border-radius: 2vw;
+    padding: 0 4%;
+}
+
+.account-box button {
+    width: 100%;
+    min-height: 5vh;
+    border: none;
+    border-radius: 2vw;
+    background: #ffc6d8;
+    color: #111;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 3%;
+    transition: .3s ease;
+}
+
+.account-box button:hover {
+    background: #fff !important;
+    color: #111 !important;
+}
+
+.logout-btn {
+    background: #ffc6d8 !important;
+    color: #111 !important;
+}
+
+.logout-btn:hover {
+    background: #fff !important;
+    color: #111 !important;
+}
+
+.user-icon {
+    cursor: pointer;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    background: #000;
+    z-index: 20;
+}
+
+.hero video {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    z-index: 20;
+}
+
+.hero .overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    z-index: 21;
+}
+
+/* ================= ABOUT ================= */
+.about {
+    width: 100%;
+    min-height: 90vh;
+    background: #000;
+    color: #fff;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    padding: 5% 7%;
+    gap: 5%;
+}
+
+.about-model {
+    width: 50%;
+    height: 85vh;
+    overflow: hidden;
+}
+
+.about-model img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-text {
+    width: 45%;
+    text-align: left;
+}
+
+.about-text span {
+    display: block;
+    font-family: 'Cinzel', serif;
+    font-size: 2.5vw;
+    font-weight: 700;
+    color: #ffc6d8;
+    letter-spacing: .3vw;
+    margin-bottom: 4%;
+    text-transform: uppercase;
+}
+
+.about-text p {
+    font-size: 1vw;
+    line-height: 2;
+    color: #ddd;
+    margin-bottom: 3%;
+}
+
+.about-text a {
+    display: inline-block;
+    color: #ffc6d8;
+    font-size: 1vw;
+    margin: 3% 0 4%;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.about-text a:hover {
+    color: #fff;
+}
+
+.about-text img,
+.lens-img {
+    display: block;
+    width: 100%;
+    height: 30vh;
+    object-fit: cover;
+    border-radius: 4%;
+    margin-top: 3%;
+    cursor: pointer;
+    transition: .5s ease;
+}
+
+.about-text img:hover,
+.lens-img:hover {
+    transform: scale(1.03);
+}
+
+/* ================= REVEAL ================= */
+.reveal {
+    opacity: 0;
+    transform: translateY(8vh);
+    animation: revealImage linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 100%;
+}
+
+@keyframes revealImage {
+    from {
+        opacity: 0;
+        transform: translateY(8vh);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@supports not (animation-timeline: view()) {
+    .reveal {
+        opacity: 1;
+        transform: translateY(0);
+        animation: none;
+    }
+}
+
+/* ================= BANNERS / PARALLAX ================= */
+.banner {
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: zoom 8s infinite alternate;
+}
+
+@keyframes zoom {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.08);
+    }
+}
+
+.banner .overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, .3);
+}
+
+.banner h1 {
+    color: #fff;
+    font-size: 4vw;
+}
+
+.parallax-bg {
+    width: 100%;
+    min-height: 100vh;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.about-banner {
+    background-image: url("img/y.jpg");
+}
+
+.products-banner {
+    background-image: url("img/en.jpg");
+}
+
+.reviews-banner {
+    background-image: url("img/end.png");
+}
+
+.overlay-text {
+    position: relative;
+    text-align: center;
+    color: #fff;
+}
+
+.overlay-text h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 5vw;
+    color: #ffc6d8;
+}
+
+.overlay-text p {
+    font-size: 1.5vw;
+    letter-spacing: .15vw;
+}
+
+/* ================= PRODUCTS ================= */
+.products {
+    width: 100%;
+    background: #fbf7f7;
+    padding: 4% 7%;
+}
+
+.products-title {
+    text-align: center;
+    margin-bottom: 5%;
+}
+
+.products-title span {
+    color: #d98eaa;
+    font-family: 'Cinzel', serif;
+    font-size: 3vw;
+    letter-spacing: .3vw;
+}
+
+.products-slider {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.products-track {
+    display: flex;
+    gap: 2%;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    width: 100%;
+    padding: 2% 1%;
+}
+
+.products-track::-webkit-scrollbar,
+.reels-container::-webkit-scrollbar,
+.review-cards::-webkit-scrollbar {
+    display: none;
+}
+
+.product-card {
+    flex: 0 0 23%;
+    min-width: 0;
+    text-align: center;
+}
+
+.product-img {
+    position: relative;
+    width: 100%;
+    height: 27vw;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 58% 42% 63% 37% / 39% 58% 42% 61%;
+    box-shadow: 0 1vw 2.3vw rgba(255, 198, 216, .25);
+    transition: .8s ease;
+    animation: waveFloat 3s ease-in-out infinite;
+}
+
+/* تأخير حركة المنتجات الستة */
+.product-card:nth-child(1) .product-img {
+    animation-delay: 0s;
+}
+
+.product-card:nth-child(2) .product-img {
+    animation-delay: .4s;
+}
+
+.product-card:nth-child(3) .product-img {
+    animation-delay: .8s;
+}
+
+.product-card:nth-child(4) .product-img {
+    animation-delay: 1.2s;
+}
+
+.product-card:nth-child(5) .product-img {
+    animation-delay: 1.6s;
+}
+
+.product-card:nth-child(6) .product-img {
+    animation-delay: 2s;
+}
+
+/* حركة الموجة المستمرة */
+@keyframes waveFloat {
+    0%, 100% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 0 -0.75rem;
+    }
+}
+
+.product-img img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 1s ease;
+}
+
+.hover-img {
+    opacity: 0;
+    transform: scale(1.15);
+}
+
+.product-card:hover .main-img {
+    opacity: 0;
+    transform: scale(1.1) rotate(-3deg);
+}
+
+.product-card:hover .hover-img {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.product-card:hover .product-img {
+    animation: liquid 1.4s ease forwards;
+}
+
+@keyframes liquid {
+    0% {
+        border-radius: 58% 42% 63% 37% / 39% 58% 42% 61%;
+        transform: scale(1);
+    }
+
+    30% {
+        border-radius: 45% 55% 38% 62% / 58% 38% 62% 42%;
+        transform: scale(1.03);
+    }
+
+    60% {
+        border-radius: 63% 37% 55% 45% / 42% 60% 40% 58%;
+        transform: scale(1.07);
+    }
+
+    100% {
+        border-radius: 52% 48% 60% 40% / 48% 52% 45% 55%;
+        transform: scale(1.08);
+    }
+}
+
+.product-card h3 {
+    margin-top: 4%;
+    color: #c77e9b;
+    font-family: 'Cinzel', serif;
+    font-size: 1.5vw;
+}
+
+.product-card p {
+    color: #c77e9b;
+    font-size: 1.1vw;
+}
+
+.price-cart {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+    margin-top: 2%;
+}
+
+.price-cart span {
+    color: #c77e9b;
+    font-size: 1.1vw;
+    font-weight: 600;
+}
+
+.cart-icon {
+    color: #c77e9b;
+    font-size: 1.3vw;
+    width: 1em;
+    height: 1em;
+    display: inline-block;
+    vertical-align: middle;
+    cursor: pointer;
+    transition: .4s ease;
+}
+
+.cart-icon:hover {
+    color: #ff8fb8;
+    transform: translateY(-.4vw);
+}
+
+/* ================= SLIDER ARROWS ================= */
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 3.5vw;
+    height: 3.5vw;
+    border: none;
+    border-radius: 50%;
+    background: #ffc6d8;
+    color: #fff;
+    font-size: 2vw;
+    cursor: pointer;
+    transition: .3s ease;
+    z-index: 10;
+}
+
+.arrow:hover {
+    background: #e99bb8;
+    transform: translateY(-50%) scale(1.08);
+}
+
+.left,
+.arrow-left {
+    left: -2%;
+}
+
+.right,
+.arrow-right {
+    right: -2%;
+}
+
+/* ================= CUSTOMER REVIEWS ================= */
+.reviews {
+    width: 100%;
+    margin: auto;
+    padding: 3% 4% 5%;
+    overflow: hidden;
+    position: relative;
+    background: #f8f3ef;
+    color: #f0b7e1;
+    font-family: 'Cairo', sans-serif;
+}
+
+.top-title {
+    text-align: center;
+    margin-bottom: 3%;
+}
+
+.main-title {
+    direction: ltr;
+    font-family: 'Playfair Display', serif;
+    font-size: 3.2vw;
+    font-weight: 500;
+    color: #332630;
+    margin-bottom: 1%;
+}
+
+.main-title span {
+    color: #673b67;
+}
+
+.arabic-title {
+    font-size: 1.15vw;
+    font-weight: 600;
+    color: #51394c;
+    margin-bottom: 1%;
+}
+
+.arabic-title::before {
+    content: "♥";
+    color: #9b668b;
+    margin-left: .5%;
+}
+
+.description {
+    font-size: .9vw;
+    color: #75686f;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    direction: ltr;
+    margin: 1.5% 0;
+}
+
+.script-title {
+    font-family: 'Parisienne', cursive;
+    font-size: 2.5vw;
+    color: #493442;
+    direction: ltr;
+}
+
+.more-link,
+.write-review {
+    text-decoration: none;
+    color: #60405f;
+    font-size: .85vw;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 1%;
+}
+
+.more-link span {
+    font-size: 1.5vw;
+}
+
+.reels-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.2%;
+    flex-wrap: nowrap;
+    overflow: hidden;
+    width: 100%;
+    padding: 4% 0;
+    perspective: 75rem;
+    transform-style: preserve-3d;
+}
+
+.reel {
+    position: relative;
+    flex: 0 0 18.5%;
+    height: 27vw;
+    border-radius: 1vw;
+    overflow: hidden;
+    background: #ddd;
+    transition: all 0.6s ease;
+    transform: scale(.85);
+    opacity: .8;
+}
+
+/* الفيديوهات */
+.reel video,
+.reel img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* الوسط */
+.reel:nth-child(3) {
+    transform: scale(1.12) translateZ(3.125rem);
+    opacity: 1;
+    z-index: 5;
+}
+
+/* اليسار */
+.reel:nth-child(2) {
+    transform: rotateY(25deg) scale(.85);
+}
+
+.reel:nth-child(1) {
+    transform: rotateY(35deg) scale(.75);
+}
+
+/* اليمين */
+.reel:nth-child(4) {
+    transform: rotateY(-25deg) scale(.85);
+}
+
+.reel:nth-child(5) {
+    transform: rotateY(-35deg) scale(.75);
+}
+
+/* عند المرور */
+.reel:hover {
+    transform: translateY(-0.75rem) scale(1.08);
+    opacity: 1;
+    z-index: 10;
+}
+
+/* مدة الفيديو */
+.duration {
+    position: absolute;
+    z-index: 4;
+    bottom: 3%;
+    left: 4%;
+    color: #fff;
+    font-size: .7vw;
+}
+
+/* ================= REVIEW CARDS ================= */
+.reviews-heading {
+    margin-top: 4%;
+}
+
+.reviews-title-box {
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+}
+
+.comment-icon {
+    font-size: 1.5vw;
+    color: #60405f;
+}
+
+.cards-container {
+    position: relative;
+    margin-top: 1%;
+}
+
+.review-cards {
+    position: relative;
+    display: flex;
+    gap: 1.5%;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.review-card {
+    flex: 0 0 calc((100% - 3%) / 3);
+    min-width: 0;
+    scroll-snap-align: start;
+    background: #fbf8f5;
+    border: .08vw solid #e7ded9;
+    border-radius: 1.2vw;
+    padding: 3%;
+    min-height: 30vw;
+    box-shadow: 0 .15vw .4vw rgba(67, 46, 58, .025);
+}
+
+.review-image {
+    width: 100%;
+    height: 12vw;
+    border-radius: .7vw;
+    object-fit: cover;
+    display: block;
+}
+
+.rating {
+    display: flex;
+    gap: .2%;
+    margin-top: 2%;
+    color: #724267;
+    font-size: 1.2vw;
+}
+
+.rating .empty {
+    color: transparent;
+    -webkit-text-stroke: .07vw #724267;
+}
+
+.customer {
+    display: flex;
+    align-items: center;
+    gap: 2%;
+    margin-top: 1.2%;
+}
+
+.customer img {
+    width: 3vw;
+    height: 3vw;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.customer-info {
+    text-align: right;
+}
+
+.customer-name {
+    font-size: .9vw;
+    font-weight: 700;
+    color: #332b31;
+}
+
+.date {
+    font-size: .7vw;
+    color: #91868b;
+    margin-top: .3%;
+}
+
+.review-text {
+    margin: 3% 0;
+    text-align: center;
+    font-size: .9vw;
+    line-height: 2;
+    color: #554b50;
+    min-height: 5vw;
+}
+
+.product-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 2%;
+    background: #f2efec;
+    padding: 1.5% 3%;
+    border-radius: 2vw;
+    color: #5e575a;
+    font-size: .75vw;
+}
+
+.tag-color {
+    width: 1.4vw;
+    height: 1.4vw;
+    border-radius: 50%;
+    border: .07vw solid #d6d0cc;
+    box-shadow: inset 0 .5vw 1vw rgba(0, 0, 0, .15);
+}
+
+.gray {
+    background: #c3c4c0;
+}
+
+.brown {
+    background: #d0b58e;
+}
+
+.green {
+    background: #b2b89c;
+}
+
+.dots {
+    display: flex;
+    justify-content: center;
+    gap: 1%;
+    margin-top: 2%;
+}
+
+.dot {
+    width: .7vw;
+    height: .7vw;
+    border-radius: 50%;
+    background: #d7c6d1;
+}
+
+.dot.active {
+    background: #80627c;
+}
+
+/* ABOUT PRODUCT FLOAT ANIMATION */
+.lens-img {
+    animation: lensFloat 3s ease-in-out infinite;
+    will-change: transform;
+}
+
+@keyframes lensFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-1.5rem);
+    }
+}
+
+/* ================= BOOKING ================= */
+.booking {
+    width: 100%;
+    min-height: 50vh;
+    padding: 2% 2%;
+    background: #fff0f5;
+    display: flow-root;
+}
+
+.booking-card {
+    width: 85%;
+    max-width: 50%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: .85fr 1.4fr;
+    background: #fff;
+    border-radius: 2vw;
+    overflow: hidden;
+    box-shadow: 0 1.5vw 4vw rgba(70, 45, 40, .08);
+}
+
+.booking-intro {
+    padding: 8% 7%;
+    background: #e99bb8;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.booking-small {
+    font-size: .8vw;
+    letter-spacing: .2vw;
+    margin-bottom: 3%;
+    opacity: .7;
+}
+
+.booking-intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.4vw;
+    font-weight: 500;
+    line-height: 1;
+    margin: 0 0 4%;
+}
+
+.booking-intro h2 span {
+    display: block;
+    font-family: 'Parisienne', cursive;
+    font-size: 4.2vw;
+    font-weight: 400;
+}
+
+.booking-intro p {
+    font-family: 'Cairo', sans-serif;
+    font-size: 1vw;
+    line-height: 2;
+    max-width: 90%;
+    opacity: .75;
+}
+
+.booking-note {
+    margin-top: 6%;
+    font-family: 'Playfair Display', serif;
+    font-size: .9vw;
+    font-style: italic;
+    opacity: .7;
+}
+
+.booking-note span {
+    margin-right: 2%;
+}
+
+.booking-form {
+    padding: 7%;
+}
+
+.form-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6vw;
+    margin-bottom: 5%;
+}
+
+.form-title span {
+    font-size: .8vw;
+    letter-spacing: .1vw;
+    opacity: .5;
+    margin-right: 2%;
+}
+
+.input-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4%;
+}
+
+.input-group {
+    margin-bottom: 4%;
+}
+
+.input-group label {
+    display: block;
+    font-family: 'Cairo', sans-serif;
+    font-size: .8vw;
+    margin-bottom: 1.5%;
+    opacity: .7;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+    width: 100%;
+    border: none;
+    border-bottom: .08vw solid #e99bb8;
+    background: transparent;
+    padding: 2% .5%;
+    outline: none;
+    font-family: 'Cairo', sans-serif;
+    font-size: .9vw;
+}
+
+.input-group textarea {
+    padding-bottom: 0;
+    line-height: 1;
+    height: 2.5em;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus {
+    border-bottom-color: #e99bb8;
+}
+
+.booking-btn {
+    margin-top: 3%;
+    width: 100%;
+    padding: 2.5% 4%;
+    border: none;
+    border-radius: 3vw;
+    background: #e99bb8;
+    color: #fff;
+    font-family: 'Cairo', sans-serif;
+    font-size: .9vw;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.booking-btn span {
+    margin-left: 3%;
+    font-size: 1.2vw;
+}
+
+.booking-btn:hover {
+    transform: translateY(-.2vw);
+    opacity: .9;
+}
+
+body:has(.booking-section) {
+    background: #e99bb8;
+}
+
+.booking-section {
+    background: #fff0f5;
+}
+
+.booking-card {
+    width: 75%;
+    max-width: 75%;
+    margin: auto;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+/* Tablets and small laptops */
+@media screen and (max-width: 56.25rem) {
+
+    .top {
+        min-height: 9vh;
+        height: auto;
+        padding: 2% 4%;
+        flex-wrap: wrap;
+        gap: 2vw;
+    }
+
+    .logo h1 {
+        font-size: 4vw;
+    }
+
+    .logo p {
+        font-size: 1vw;
+    }
+
+    .icons span,
+    .icons label {
+        font-size: 2vw;
+    }
+
+    .search input {
+        width: 18vw;
+        font-size: 1.3vw;
+    }
+
+    nav {
+        gap: 4%;
+        flex-wrap: wrap;
+        padding: 2% 1%;
+    }
+
+    nav a {
+        font-size: 1.5vw;
+    }
+
+    .about {
+        min-height: auto;
+        gap: 4%;
+        padding: 8% 5%;
+    }
+
+    .about-model {
+        height: 65vh;
+    }
+
+    .about-text span {
+        font-size: 3.5vw;
+    }
+
+    .about-text p,
+    .about-text a {
+        font-size: 1.6vw;
+    }
+
+    .products {
+        padding: 6% 5%;
+    }
+
+    .products-title span {
+        font-size: 4vw;
+    }
+
+    .product-card {
+        flex-basis: 31%;
+    }
+
+    .product-img {
+        height: 34vw;
+    }
+
+    .product-card h3 {
+        font-size: 2vw;
+    }
+
+    .product-card p,
+    .price-cart span {
+        font-size: 1.6vw;
+    }
+
+    .cart-icon {
+        font-size: 2vw;
+    }
+
+    .main-title {
+        font-size: 4vw;
+    }
+
+    .arabic-title {
+        font-size: 1.7vw;
+    }
+
+    .description {
+        font-size: 1.4vw;
+    }
+
+    .script-title {
+        font-size: 3.2vw;
+    }
+
+    .reel {
+        flex-basis: 18%;
+        height: 34vw;
+    }
+
+    .review-cards {
+        gap: 2%;
+    }
+
+.review-cards {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    align-items: stretch;
+    gap: 4vw;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 1rem 2vw 1.5rem;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+}
+
+.review-cards::-webkit-scrollbar {
+    display: none;
+}
+
+.review-card {
+    display: flex;
+    flex-direction: column;
+    flex: 0 0 85%;
+    width: 85%;
+    min-width: 85%;
+    max-width: 85%;
+    min-height: auto;
+    padding: 4%;
+    box-sizing: border-box;
+}
+
+.review-image {
+    height: 45vw;
+}
+
+.review-text {
+    font-size: 3.5vw;
+}
+
+    .booking-card {
+        width: 90%;
+        max-width: 90%;
+    }
+
+    .booking-intro h2 {
+        font-size: 4vw;
+    }
+
+    .booking-intro h2 span {
+        font-size: 4.5vw;
+    }
+
+    .booking-intro p {
+        font-size: 1.5vw;
+    }
+
+    .form-title {
+        font-size: 2vw;
+    }
+
+    .input-group label,
+    .input-group input,
+    .input-group select,
+    .input-group textarea,
+    .booking-btn {
+        font-size: 1.4vw;
+    }
+}
+
+/* ================= MOBILE REFINEMENTS (<=600px) ================= */
+@media screen and (max-width: 37.5rem) {
+
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    .top {
+        min-height: 0;
+        height: auto;
+        padding: .6rem .9rem;
+        gap: .5rem;
+        flex-wrap: nowrap;
+    }
+
+    .logo {
+        order: 1;
+        flex: 0 0 auto;
+    }
+
+    .logo h1 {
+        font-size: clamp(1.35rem, 6vw, 1.8rem);
+        letter-spacing: .08rem;
+        white-space: nowrap;
+    }
+
+    .logo p {
+        font-size: clamp(.6rem, 1.6vw, .75rem);
+        letter-spacing: .08rem;
+        margin-top: .15rem;
+        white-space: nowrap;
+    }
+
+    .icons {
+        order: 0;
+        gap: .4rem;
+    }
+
+    .icons span,
+    .icons label {
+        font-size: clamp(1.05rem, 3.6vw, 1.35rem);
+        margin-right: 0;
+    }
+
+    .search {
+        order: 2;
+    }
+
+    .search input {
+        width: clamp(5.8rem, 28vw, 9rem);
+        height: 2.75rem;
+        border-radius: 1.4rem;
+        padding: 0 .9rem;
+        font-size: clamp(.82rem, 2.6vw, .95rem);
+    }
+
+    .search input:hover,
+    .search input:focus {
+        width: clamp(7rem, 32vw, 10rem);
+        box-shadow: 0 0 .8rem #ffc6d8;
+    }
+
+    nav {
+        gap: clamp(.45rem, 3vw, .9rem);
+        padding: .4rem 0;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        overflow-x: auto;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    nav::-webkit-scrollbar {
+        display: none;
+    }
+
+    nav a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 2.75rem;
+        font-size: clamp(.8rem, 2.7vw, .98rem);
+        letter-spacing: .02rem;
+        padding: .15rem .2rem;
+        white-space: nowrap;
+    }
+
+    .hero {
+        height: 78vh;
+        min-height: 24rem;
+    }
+
+    .about {
+        flex-direction: column;
+        min-height: auto;
+        padding: clamp(2rem, 10vw, 3.5rem) clamp(1rem, 5vw, 1.75rem);
+        gap: clamp(1.5rem, 6vw, 2.5rem);
+    }
+
+    .about-model,
+    .about-text {
+        width: 100%;
+    }
+
+    .about-model {
+        height: clamp(14rem, 52vw, 22rem);
+    }
+
+    .about-text {
+        text-align: center;
+    }
+
+    .about-text span {
+        font-size: clamp(1.45rem, 6vw, 1.9rem);
+        letter-spacing: .12rem;
+        margin-bottom: .8rem;
+    }
+
+    .about-text p,
+    .about-text a {
+        font-size: clamp(.95rem, 3vw, 1.1rem);
+        line-height: 1.9;
+    }
+
+    .about-text img,
+    .lens-img {
+        height: clamp(12rem, 42vw, 18rem);
+        border-radius: .8rem;
+        margin-top: .8rem;
+    }
+
+    .banner {
+        height: 52vh;
+        min-height: 16rem;
+    }
+
+    /* PARALLAX IMAGE MOVEMENT */
+
+    .parallax-bg {
+        min-height: 52vh;
+        background-attachment: fixed;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .banner h1,
+    .overlay-text h1 {
+        font-size: clamp(1.8rem, 8vw, 2.8rem);
+    }
+
+    .overlay-text p {
+        font-size: clamp(.9rem, 3vw, 1.1rem);
+    }
+
+    /* PRODUCTS */
+
+    .products {
+        padding: clamp(2rem, 9vw, 3rem) clamp(.9rem, 5vw, 1.5rem);
+    }
+
+    .products-title {
+        margin-bottom: clamp(1.2rem, 7vw, 2rem);
+    }
+
+    .products-title span {
+        font-size: clamp(1.6rem, 7vw, 2.3rem);
+        letter-spacing: .12rem;
+    }
+
+    .products-track {
+        display: flex;
+        flex-direction: row;
+        align-items: stretch;
+        justify-content: flex-start;
+        gap: 4vw;
+        width: 100%;
+        padding: .8rem 2vw 1.5rem;
+        overflow-x: auto;
+        overflow-y: hidden;
+        scroll-behavior: smooth;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+    }
+
+    .products-track::-webkit-scrollbar {
+        display: none;
+    }
+
+    .product-card {
+        flex: 0 0 65%;
+        width: 65%;
+        max-width: 65%;
+    }
+
+    .product-img {
+        width: 100%;
+        height: clamp(13rem, 65vw, 20rem);
+        border-radius: 48% 52% 55% 45% / 45% 48% 52% 55%;
+        box-shadow: 0 .8rem 1.8rem rgba(255, 198, 216, .22);
+    }
+
+    .product-card h3 {
+        font-size: clamp(1.15rem, 5vw, 1.45rem);
+        margin-top: .7rem;
+    }
+
+    .product-card p,
+    .price-cart span {
+        font-size: clamp(.88rem, 3.4vw, 1.02rem);
+    }
+
+    .cart-icon {
+        font-size: clamp(1.2rem, 4.6vw, 1.5rem);
+    }
+
+    /* REVIEWS */
+
+    .reviews {
+        padding: clamp(1.8rem, 7vw, 2.8rem) clamp(.9rem, 4vw, 1.4rem) clamp(2rem, 8vw, 3rem);
+        overflow: hidden;
+    }
+
+    .main-title {
+        font-size: clamp(1.7rem, 7vw, 2.4rem);
+    }
+
+    .arabic-title {
+        font-size: clamp(.9rem, 3vw, 1.1rem);
+        margin-bottom: .4rem;
+    }
+
+    .description {
+        font-size: clamp(.85rem, 2.7vw, 1rem);
+        line-height: 1.8;
+    }
+
+    .section-heading {
+        gap: clamp(.5rem, 3vw, 1rem);
+        margin: clamp(.8rem, 3vw, 1.2rem) 0;
+    }
+
+    .script-title {
+        font-size: clamp(1.7rem, 6vw, 2.4rem);
+    }
+
+    .more-link,
+    .write-review {
+        font-size: clamp(.85rem, 2.7vw, 1rem);
+        gap: .4rem;
+    }
+
+    .more-link span {
+        font-size: clamp(1rem, 4vw, 1.3rem);
+    }
+
+    .reels-container {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        overflow-x: auto;
+        overflow-y: hidden;
+        gap: clamp(.8rem, 4vw, 1.4rem);
+        padding: clamp(1.2rem, 6vw, 2rem) clamp(.6rem, 3vw, 1rem);
+        perspective: 70rem;
+        scroll-behavior: smooth;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+    }
+
+    .reels-container::-webkit-scrollbar {
+        display: none;
+    }
+
+    .reel {
+        position: relative;
+        flex: 0 0 68%;
+        height: clamp(15rem, 92vw, 26rem);
+        border-radius: 1.2rem;
+        opacity: 1;
+        transform: scale(.94);
+        transition: transform .5s ease;
+    }
+
+    .reel:nth-child(1),
+    .reel:nth-child(2),
+    .reel:nth-child(3),
+    .reel:nth-child(4),
+    .reel:nth-child(5) {
+        transform: scale(.94);
+    }
+
+    .reel:nth-child(3) {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    .reel:active {
+        transform: scale(.96);
+    }
+
+    .duration {
+        position: absolute;
+        z-index: 4;
+        bottom: 4%;
+        left: 4%;
+        color: #fff;
+        font-size: clamp(.75rem, 2.6vw, .9rem);
+        text-shadow: 0 1px 4px rgba(0, 0, 0, .45);
+    }
+
+    .reviews-title-box {
+        gap: clamp(.5rem, 2vw, .8rem);
+    }
+
+    .comment-icon {
+        font-size: clamp(1rem, 4vw, 1.3rem);
+    }
+
+    /* REVIEW CARDS - HORIZONTAL SCROLL */
+
+    .review-cards {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        align-items: stretch;
+        gap: 4vw;
+        width: 100%;
+        overflow-x: auto;
+        overflow-y: hidden;
+        padding: 1rem 2vw 1.5rem;
+        scroll-behavior: smooth;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+    }
+
+    .review-cards::-webkit-scrollbar {
+        display: none;
+    }
+
+    .review-card {
+        display: flex;
+        flex-direction: column;
+        flex: 0 0 85%;
+        width: 85%;
+        min-width: 85%;
+        max-width: 85%;
+        min-height: auto;
+        padding: clamp(.9rem, 4vw, 1.3rem);
+        border-radius: 1rem;
+        border-width: .5px;
+        box-shadow: 0 .4rem 1rem rgba(67, 46, 58, .04);
+        box-sizing: border-box;
+    }
+
+    .review-image {
+        height: clamp(10rem, 48vw, 15rem);
+        border-radius: .8rem;
+    }
+
+    .rating {
+        font-size: clamp(1rem, 4vw, 1.2rem);
+        gap: .15rem;
+        margin-top: .6rem;
+    }
+
+    .customer img {
+        width: clamp(2.4rem, 9vw, 3.2rem);
+        height: clamp(2.4rem, 9vw, 3.2rem);
+    }
+
+    .customer-name {
+        font-size: clamp(.9rem, 3vw, 1.05rem);
+    }
+
+    .date {
+        font-size: clamp(.78rem, 2.5vw, .92rem);
+        margin-top: .15rem;
+    }
+
+    .review-text {
+        min-height: auto;
+        font-size: clamp(.95rem, 3vw, 1.1rem);
+        line-height: 1.9;
+        margin: clamp(.8rem, 3vw, 1.1rem) 0;
+    }
+
+    .product-tag {
+        font-size: clamp(.78rem, 2.5vw, .92rem);
+        padding: .45rem .8rem;
+        border-radius: 1rem;
+        gap: .4rem;
+    }
+
+    .tag-color {
+        width: .85rem;
+        height: .85rem;
+        border: .5px solid #d6d0cc;
+        box-shadow: inset 0 .3rem .6rem rgba(0, 0, 0, .12);
+    }
+
+    .dots {
+        gap: .6rem;
+        margin-top: clamp(.8rem, 3vw, 1.2rem);
+    }
+
+    .dot {
+        width: .7rem;
+        height: .7rem;
+    }
+
+    /* BOOKING - REDUCED HEIGHT */
+
+    .booking {
+        padding: 1.2rem .8rem;
+    }
+
+    .booking-card {
+        width: 90%;
+        max-width: 90%;
+        margin: auto;
+        grid-template-columns: 1fr;
+        border-radius: 1rem;
+        box-shadow: 0 .6rem 1.5rem rgba(70, 45, 40, .08);
+    }
+
+    .booking-intro {
+        padding: .8rem 1.1rem;
+    }
+
+    .booking-small {
+        font-size: clamp(.72rem, 2.3vw, .85rem);
+        letter-spacing: .1rem;
+        margin-bottom: .35rem;
+    }
+
+    .booking-intro h2 {
+        font-size: clamp(1.5rem, 6.5vw, 2.1rem);
+        margin: 0 0 .35rem;
+    }
+
+    .booking-intro h2 span {
+        font-size: clamp(1.7rem, 7vw, 2.4rem);
+    }
+
+    .booking-intro p {
+        max-width: 100%;
+        font-size: clamp(.82rem, 2.8vw, .98rem);
+        line-height: 1.6;
+    }
+
+    .booking-note {
+        margin-top: .4rem;
+        font-size: clamp(.78rem, 2.5vw, .9rem);
+    }
+
+    .booking-form {
+        padding: .8rem 1.1rem 1rem;
+    }
+
+    .form-title {
+        font-size: clamp(1.05rem, 4.5vw, 1.4rem);
+        margin-bottom: .5rem;
+    }
+
+    .form-title span {
+        font-size: clamp(.7rem, 2.3vw, .85rem);
+        margin-right: .35rem;
+    }
+
+    .input-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .input-group {
+        margin-bottom: .5rem;
+    }
+
+    .input-group label {
+        font-size: clamp(.82rem, 2.7vw, .95rem);
+        margin-bottom: .15rem;
+    }
+
+    .input-group input,
+    .input-group select,
+    .input-group textarea {
+        font-size: clamp(.88rem, 2.8vw, 1rem);
+        padding: .4rem .3rem;
+        border-bottom-width: 1px;
+    }
+
+    .input-group textarea {
+        height: auto;
+        min-height: 2.8rem;
+        line-height: 1.5;
+        padding-bottom: .3rem;
+    }
+
+    .booking-btn {
+        margin-top: .3rem;
+        font-size: clamp(.9rem, 3vw, 1.02rem);
+        padding: .65rem 1rem;
+        border-radius: 999px;
+        min-height: 2.5rem;
+    }
+
+    .booking-btn span {
+        font-size: clamp(.95rem, 3.5vw, 1.15rem);
+        margin-left: .4rem;
+    }
+
+    /* ACCOUNT */
+
+    .account-box {
+        width: 88%;
+        max-width: 24rem;
+        max-height: calc(100vh - 1.5rem);
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        padding: 7% 6%;
+        border-radius: 1.4rem;
+    }
+
+    .account-box h2 {
+        font-size: clamp(1.25rem, 6vw, 1.6rem);
+        margin-bottom: 8%;
+    }
+
+    .account-box input {
+        min-height: 3rem;
+        margin-bottom: 5%;
+        border-radius: .9rem;
+        font-size: clamp(.95rem, 3.6vw, 1.05rem);
+        padding: 0 4%;
+    }
+
+    .account-box button {
+        min-height: 3rem;
+        border-radius: .9rem;
+        font-size: clamp(.95rem, 3.6vw, 1.05rem);
+        margin-top: 4%;
+    }
+
+    #account-message {
+        font-size: clamp(.82rem, 3vw, .95rem);
+        min-height: 1.2em;
+    }
+}
+
+
+/* ================= SHORT LANDSCAPE REFINEMENTS ================= */
+@media screen and (orientation: landscape) and (max-height: 32rem) and (max-width: 60rem) {
+
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    .top {
+        min-height: 0;
+        height: auto;
+        padding: .5rem .8rem;
+        gap: .4rem;
+        flex-wrap: nowrap;
+    }
+
+    .logo {
+        flex: 0 0 auto;
+    }
+
+    .logo h1 {
+        font-size: clamp(1.2rem, 3vw, 1.6rem);
+        white-space: nowrap;
+    }
+
+    .logo p {
+        font-size: clamp(.6rem, 1.2vw, .75rem);
+        letter-spacing: .08rem;
+        margin-top: .1rem;
+        white-space: nowrap;
+    }
+
+    .icons {
+        gap: .35rem;
+    }
+
+    .icons span,
+    .icons label {
+        font-size: clamp(.95rem, 1.8vw, 1.2rem);
+        margin-right: 0;
+    }
+
+    .search input {
+        width: clamp(7rem, 12vw, 10rem);
+        height: 2.4rem;
+        border-radius: 1.2rem;
+        padding: 0 .8rem;
+        font-size: clamp(.8rem, 1.2vw, .95rem);
+    }
+
+    .search input:hover,
+    .search input:focus {
+        width: clamp(8rem, 14vw, 11rem);
+    }
+
+    nav {
+        gap: clamp(.4rem, 1.5vw, .8rem);
+        padding: .35rem 0;
+    }
+
+    nav a {
+        font-size: clamp(.85rem, 1.4vw, 1rem);
+        min-height: 2.5rem;
+        letter-spacing: .02rem;
+    }
+
+    .hero {
+        height: 100vh;
+        min-height: 18rem;
+    }
+
+    .about {
+        flex-direction: row;
+        min-height: auto;
+        padding: clamp(1rem, 4vw, 2rem) clamp(.8rem, 3vw, 1.5rem);
+        gap: clamp(1rem, 4vw, 2rem);
+    }
+
+    .about-model {
+        width: 42%;
+        height: clamp(12rem, 62vh, 20rem);
+    }
+
+    .about-text {
+        width: 58%;
+        text-align: left;
+    }
+
+    .about-text span {
+        font-size: clamp(1.2rem, 3vw, 1.8rem);
+        margin-bottom: .6rem;
+    }
+
+    .about-text p,
+    .about-text a {
+        font-size: clamp(.9rem, 1.6vw, 1.05rem);
+        line-height: 1.8;
+    }
+
+    .about-text img,
+    .lens-img {
+        height: clamp(8rem, 42vh, 14rem);
+        margin-top: .6rem;
+    }
+
+    .banner {
+        height: 46vh;
+        min-height: 12rem;
+    }
+
+    /* PARALLAX IMAGE MOVEMENT */
+
+    .parallax-bg {
+        min-height: 46vh;
+        background-attachment: fixed;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .banner h1,
+    .overlay-text h1 {
+        font-size: clamp(1.5rem, 5vw, 2.2rem);
+    }
+
+    .overlay-text p {
+        font-size: clamp(.85rem, 2vw, 1rem);
+    }
+
+    /* PRODUCTS */
+
+    .products {
+        padding: clamp(1.2rem, 5vw, 2rem) clamp(.8rem, 3vw, 1.5rem);
+    }
+
+    .products-title {
+        margin-bottom: clamp(.8rem, 4vw, 1.5rem);
+    }
+
+    .products-title span {
+        font-size: clamp(1.4rem, 4vw, 2rem);
+    }
+
+    .products-track {
+        display: flex;
+        flex-direction: row;
+        align-items: stretch;
+        gap: clamp(.8rem, 2vw, 1.2rem);
+        overflow-x: auto;
+        overflow-y: hidden;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .products-track::-webkit-scrollbar {
+        display: none;
+    }
+
+    .product-card {
+        flex: 0 0 30%;
+    }
+
+    .product-img {
+        height: clamp(11rem, 58vh, 18rem);
+    }
+
+    .product-card h3 {
+        font-size: clamp(1rem, 1.8vw, 1.25rem);
+        margin-top: .5rem;
+    }
+
+    .product-card p,
+    .price-cart span {
+        font-size: clamp(.85rem, 1.4vw, 1rem);
+    }
+
+    .cart-icon {
+        font-size: clamp(1.05rem, 1.8vw, 1.3rem);
+    }
+
+    /* REVIEWS */
+
+    .reviews {
+        padding: clamp(1rem, 4vw, 1.8rem) clamp(.8rem, 3vw, 1.4rem);
+    }
+
+    .main-title {
+        font-size: clamp(1.5rem, 4vw, 2.2rem);
+    }
+
+    .arabic-title {
+        font-size: clamp(.85rem, 1.6vw, 1rem);
+    }
+
+    .description {
+        font-size: clamp(.82rem, 1.4vw, .95rem);
+        line-height: 1.7;
+    }
+
+    .script-title {
+        font-size: clamp(1.4rem, 3.5vw, 2rem);
+    }
+
+    .more-link,
+    .write-review {
+        font-size: clamp(.82rem, 1.4vw, .95rem);
+    }
+
+    .more-link span {
+        font-size: clamp(.95rem, 1.8vw, 1.15rem);
+    }
+
+    .reels-container {
+        justify-content: flex-start;
+        overflow-x: auto;
+        overflow-y: hidden;
+        gap: clamp(.6rem, 2vw, 1rem);
+        padding: clamp(.8rem, 3vw, 1.4rem) clamp(.5rem, 2vw, .9rem);
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .reels-container::-webkit-scrollbar {
+        display: none;
+    }
+
+    .reel {
+        flex: 0 0 24%;
+        height: clamp(12rem, 82vh, 24rem);
+        border-radius: 1rem;
+        opacity: 1;
+        transform: scale(.96);
+    }
+
+    .reel:nth-child(1),
+    .reel:nth-child(2),
+    .reel:nth-child(3),
+    .reel:nth-child(4),
+    .reel:nth-child(5) {
+        transform: scale(.96);
+    }
+
+    .reel:nth-child(3) {
+        transform: scale(1);
+    }
+
+    .duration {
+        font-size: clamp(.7rem, 1.4vw, .85rem);
+    }
+
+    .review-cards {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        gap: .8rem;
+        overflow-x: auto;
+        overflow-y: hidden;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .review-cards::-webkit-scrollbar {
+        display: none;
+    }
+
+    .review-card {
+        flex: 0 0 48%;
+        min-height: 0;
+        padding: clamp(.8rem, 2vw, 1.1rem);
+        border-radius: .9rem;
+    }
+
+    .review-image {
+        height: clamp(7rem, 34vh, 11rem);
+        border-radius: .6rem;
+    }
+
+    .rating {
+        font-size: clamp(.9rem, 1.5vw, 1.1rem);
+        gap: .12rem;
+        margin-top: .5rem;
+    }
+
+    .customer img {
+        width: clamp(2rem, 4vw, 2.6rem);
+        height: clamp(2rem, 4vw, 2.6rem);
+    }
+
+    .customer-name {
+        font-size: clamp(.82rem, 1.3vw, .98rem);
+    }
+
+    .date {
+        font-size: clamp(.72rem, 1.1vw, .85rem);
+    }
+
+    .review-text {
+        min-height: 0;
+        font-size: clamp(.88rem, 1.5vw, 1.02rem);
+        line-height: 1.8;
+        margin: clamp(.6rem, 1.5vw, .9rem) 0;
+    }
+
+    .product-tag {
+        font-size: clamp(.75rem, 1.2vw, .9rem);
+        padding: .4rem .7rem;
+        border-radius: .9rem;
+    }
+
+    .tag-color {
+        width: .8rem;
+        height: .8rem;
+    }
+
+    .dot {
+        width: .6rem;
+        height: .6rem;
+    }
+
+    /* BOOKING - COMPACT LANDSCAPE */
+
+    .booking {
+        padding: .8rem 1rem;
+    }
+
+    .booking-card {
+        width: 90%;
+        max-width: 90%;
+        margin: auto;
+        grid-template-columns: 1fr;
+        border-radius: .9rem;
+        box-shadow: 0 .5rem 1.2rem rgba(70, 45, 40, .08);
+    }
+
+    .booking-intro {
+        padding: .6rem 1rem;
+    }
+
+    .booking-small {
+        font-size: clamp(.7rem, 1.1vw, .82rem);
+        margin-bottom: .25rem;
+    }
+
+    .booking-intro h2 {
+        font-size: clamp(1.2rem, 2.5vw, 1.7rem);
+        margin: 0 0 .25rem;
+    }
+
+    .booking-intro h2 span {
+        font-size: clamp(1.4rem, 2.8vw, 1.9rem);
+    }
+
+    .booking-intro p {
+        font-size: clamp(.8rem, 1.3vw, .95rem);
+        line-height: 1.5;
+    }
+
+    .booking-note {
+        margin-top: .3rem;
+        font-size: clamp(.72rem, 1.1vw, .85rem);
+    }
+
+    .booking-form {
+        padding: .6rem 1rem .8rem;
+    }
+
+    .form-title {
+        font-size: clamp(1.05rem, 2vw, 1.4rem);
+        margin-bottom: .5rem;
+    }
+
+    .form-title span {
+        font-size: clamp(.68rem, 1vw, .82rem);
+    }
+
+    .input-group {
+        margin-bottom: .45rem;
+    }
+
+    .input-group label {
+        font-size: clamp(.8rem, 1.3vw, .95rem);
+        margin-bottom: .15rem;
+    }
+
+    .input-group input,
+    .input-group select,
+    .input-group textarea {
+        font-size: clamp(.85rem, 1.3vw, .98rem);
+        padding: .4rem .3rem;
+        border-bottom-width: 1px;
+    }
+
+    .input-group textarea {
+        min-height: 2.8rem;
+    }
+
+    .booking-btn {
+        font-size: clamp(.85rem, 1.3vw, .98rem);
+        padding: .6rem 1rem;
+        min-height: 2.5rem;
+        margin-top: .3rem;
+        border-radius: 999px;
+    }
+
+    .booking-btn span {
+        font-size: clamp(.9rem, 1.5vw, 1.1rem);
+    }
+
+    /* ACCOUNT */
+
+    .account-box {
+        width: 88%;
+        max-width: 26rem;
+        max-height: calc(100vh - 1rem);
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        padding: 5%;
+        border-radius: 1.2rem;
+    }
+
+    .account-box h2 {
+        font-size: clamp(1.2rem, 3vw, 1.6rem);
+        margin-bottom: 6%;
+    }
+
+    .account-box input {
+        min-height: 2.8rem;
+        margin-bottom: 4%;
+        border-radius: .8rem;
+        font-size: clamp(.9rem, 1.5vw, 1.05rem);
+    }
+
+    .account-box button {
+        min-height: 2.8rem;
+        border-radius: .8rem;
+        font-size: clamp(.9rem, 1.5vw, 1.05rem);
+    }
+
+    #account-message {
+        font-size: clamp(.78rem, 1.3vw, .92rem);
+    }
+}

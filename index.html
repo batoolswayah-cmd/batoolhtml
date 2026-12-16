@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Cinzel:wght@400;600;700&family=Manrope:wght@400;500;600;700&family=Parisienne&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <title>Leen Lenses</title>
+
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+
+    <div class="top">
+
+        <!-- Icons -->
+        <div class="icons">
+            <span>💬</span>
+            <span>♡</span>
+            <span>🛍</span>
+            <label for="account-toggle" class="user-icon">👤</label>
+        </div>
+
+        <!-- Account Toggle -->
+        <input type="checkbox" id="account-toggle">
+
+        <!-- Account Form -->
+        <div class="account-page">
+            <div class="account-box">
+
+                <h2>My Account</h2>
+
+                <input type="text" id="account-name" placeholder="Full Name">
+                <input type="email" id="account-email" placeholder="Email">
+                <input type="password" id="account-password" placeholder="Password">
+
+                <button type="button" id="login-btn">Login</button>
+                <button type="button" class="logout-btn" id="logout-btn">Logout</button>
+
+                <p id="account-message"></p>
+
+            </div>
+        </div>
+
+        <!-- Logo -->
+        <div class="logo">
+            <h1>Leen</h1>
+            <p>Touch Of Beauty</p>
+        </div>
+
+        <!-- Search -->
+        <div class="search">
+            <input type="text" placeholder="Search">
+        </div>
+
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#products">PRODUCTS</a>
+        <a href="#reviews">REVIEWS</a>
+        <a href="#booking">BOOKING</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <video autoplay muted loop playsinline>
+        <source src="img/IMG_1723.mp4" type="video/mp4">
+    </video>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about" id="about">
+
+    <!-- Model Image -->
+    <div class="about-model reveal">
+
+        <img
+            src="img/photo_10_2026-05-02_23-17-13.jpg"
+            alt="Model"
+        >
+
+    </div>
+
+    <!-- About Text -->
+    <div class="about-text reveal">
+
+        <span>ABOUT US</span>
+
+        <p>
+            Premium contact lenses designed to enhance your natural beauty
+            with comfort, elegance, and timeless style.
+            Discover our collection of beautiful colors created
+            to complete your unique look.
+        </p>
+
+        <a href="#products">
+            Explore Our Collection →
+        </a>
+
+        <!-- Lenses Image -->
+        <img
+            src="img/photo_17_2026-05-02_23-17-13.jpg"
+            alt="Lenses"
+            class="lens-img"
+        >
+
+    </div>
+
+</section>
+
+
+<!-- ================= IMAGE AFTER ABOUT ================= -->
+
+<section class="parallax-bg about-banner">
+
+    <div class="overlay-text">
+    </div>
+
+</section>
+
+
+<!-- ================= PRODUCTS ================= -->
+
+<section class="products" id="products">
+
+    <div class="products-title">
+        <span>OUR COLLECTION</span>
+    </div>
+
+    <div class="products-slider">
+
+        <button class="arrow left">‹</button>
+
+        <div class="products-track">
+
+            <!-- JAWAHER -->
+            <div class="product-card">
+
+                <div class="product-img">
+
+                    <img
+                        src="img/m1.jpg"
+                        class="main-img"
+                        alt="JAWAHER"
+                    >
+
+                    <img
+                        src="img/e1.jpg"
+                        class="hover-img"
+                        alt="JAWAHER Eye"
+                    >
+
+                </div>
+
+                <h3>JAWAHER</h3>
+
+                <div class="price-cart">
+                    <span>85 LY</span>
+                    <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                </div>
+
+            </div>
+
+
+            <!-- MOON -->
+            <div class="product-card">
+
+                <div class="product-img">
+
+                    <img
+                        src="img/m2.jpg"
+                        class="main-img"
+                        alt="MOON"
+                    >
+
+                    <img
+                        src="img/e2.jpg"
+                        class="hover-img"
+                        alt="MOON Eye"
+                    >
+
+                </div>
+
+                <h3>MOON</h3>
+
+                <div class="price-cart">
+                    <span>85 LY</span>
+                    <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                </div>
+
+            </div>
+
+
+            <!-- LAYL -->
+            <div class="product-card">
+
+                <div class="product-img">
+
+                    <img
+                        src="img/m3.jpg"
+                        class="main-img"
+                        alt="LAYL"
+                    >
+
+                    <img
+                        src="img/e3.png"
+                        class="hover-img"
+                        alt="LAYL Eye"
+                    >
+
+                </div>
+
+                <h3>LAYL</h3>
+
+                <div class="price-cart">
+                    <span>85 LY</span>
+                    <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                </div>
+
+            </div>
+
+
+            <!-- HONEY -->
+            <div class="product-card">
+
+                <div class="product-img">
+
+                    <img
+                        src="img/m4.jpg"
+                        class="main-img"
+                        alt="HONEY"
+                    >
+
+                    <img
+                        src="img/e4.jpg"
+                        class="hover-img"
+                        alt="HONEY Eye"
+                    >
+
+                </div>
+
+                <h3>HONEY</h3>
+
+                <div class="price-cart">
+                    <span>85 LY</span>
+                    <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                </div>
+
+            </div>
+
+
+            <!-- BROWNIES -->
+            <div class="product-card">
+
+                <div class="product-img">
+
+                    <img
+                        src="img/m6.png"
+                        class="main-img"
+                        alt="BROWNIES"
+                    >
+
+                    <img
+                        src="img/e6.png"
+                        class="hover-img"
+                        alt="BROWNIES Eye"
+                    >
+
+                </div>
+
+                <h3>BROWNIES</h3>
+
+                <div class="price-cart">
+                    <span>85 LY</span>
+                    <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                </div>
+
+            </div>
+
+
+            <!-- FIDDA -->
+            <div class="product-card">
+
+                <div class="product-img">
+
+                    <img
+                        src="img/m5.jpg"
+                        class="main-img"
+                        alt="FIDDA"
+                    >
+
+                    <img
+                        src="img/e5.png"
+                        class="hover-img"
+                        alt="FIDDA Eye"
+                    >
+
+                </div>
+
+                <h3>FIDDA</h3>
+
+                <div class="price-cart">
+                    <span>85 LY</span>
+                    <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                </div>
+
+            </div>
+
+        </div>
+
+        <button class="arrow right">›</button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= IMAGE AFTER PRODUCTS ================= -->
+
+<section class="parallax-bg products-banner">
+
+    <div class="overlay-text">
+    </div>
+
+</section>
+
+
+<!-- ================= REVIEWS ================= -->
+
+<section class="reviews" id="reviews">
+
+    <!-- HEADER -->
+    <div class="top-title">
+
+        <h1 class="main-title">
+            Customer <span>Reviews</span>
+        </h1>
+
+        <div class="arabic-title">
+            تجارب حقيقية من زبائننا
+        </div>
+
+        <p class="description">
+            شوفي كيف كانت تجربة بناتنا مع العدسات، وشاركينا تجربتك أنتِ أيضاً
+        </p>
+
+    </div>
+
+
+<!-- REELS TITLE -->
+<div class="section-heading" id="reels">
+</div>
+
+<div class="script-title">
+
+    Reels
+
+    <span style="font-family: Arial; font-size: 17px;">▷</span>
+
+</div>
+
+<div class="reels-container">
+
+    <div class="reel">
+        <video autoplay muted loop playsinline controls>
+            <source src="img/IMG_7366.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <div class="reel">
+        <video autoplay muted loop playsinline controls>
+            <source src="img/-7287032759586276006.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <div class="reel">
+        <video autoplay muted loop playsinline controls>
+            <source src="img/2036794089893436788.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <div class="reel">
+        <video autoplay muted loop playsinline controls>
+            <source src="img/IMG_5440.mov" type="video/quicktime">
+            <source src="img/IMG_5440.mov" type="video/mp4">
+        </video>
+    </div>
+
+    <div class="reel">
+        <video autoplay muted loop playsinline controls>
+            <source src="img/IMG_5387.MP4" type="video/mp4">
+        </video>
+    </div>
+
+</div>
+
+<div class="duration">0:17</div>
+
+<button class="arrow reel-arrow">‹</button>
+
+
+    <!-- CUSTOMER REVIEWS -->
+    <div class="section-heading reviews-heading">
+
+        <div class="reviews-title-box">
+            <div class="script-title">Customer Reviews</div>
+            <span class="comment-icon">◌</span>
+        </div>
+
+        <a href="#" class="write-review">
+            Write a Review
+            <span>✎</span>
+            <span>→</span>
+        </a>
+
+    </div>
+
+
+    <!-- REVIEW CARDS -->
+    <div class="cards-container">
+
+        <button class="arrow arrow-left">‹</button>
+        <button class="arrow arrow-right">›</button>
+
+        <div class="review-cards">
+
+
+            <!-- CARD 1 -->
+            <article class="review-card">
+
+                <img
+                    class="review-image"
+                    src="img/r1.jpg"
+                    alt="Gray lenses"
+                >
+
+                <div class="rating">
+                    ★ ★ ★ ★ ★
+                </div>
+
+                <div class="customer">
+
+                    <img
+                        src="img/avatar-44.jpg"
+                        alt=""
+                    >
+
+                    <div class="customer-info">
+
+                        <div class="customer-name">
+                            Sara Almahdi
+                        </div>
+
+                        <div class="date">
+                            12 Aug 2025
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <p class="review-text">
+                    اللون طلع يهبل جداً ومريح في العين
+                    <br>
+                    ما حسيت فيه نهائي. راح أطلب لون ثاني أكيد! 💜
+                </p>
+
+                <div class="product-tag">
+                    <span class="tag-color gray"></span>
+                    DIAMOND
+                </div>
+
+            </article>
+
+
+            <!-- CARD 2 -->
+            <article class="review-card">
+
+                <img
+                    class="review-image"
+                    src="img/r2.jpg"
+                    alt="Brown lenses"
+                >
+
+                <div class="rating">
+                    ★ ★ ★ ★ ★
+                </div>
+
+                <div class="customer">
+
+                    <img
+                        src="img/avatar-32.jpg"
+                        alt=""
+                    >
+
+                    <div class="customer-info">
+
+                        <div class="customer-name">
+                            Aya Mohamed
+                        </div>
+
+                        <div class="date">
+                            5 Aug 2025
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <p class="review-text">
+                    تجربتها كانت ممتازة. الجودة عالية
+                    <br>
+                    واللون طبيعي جداً. أنصح فيها بقوة 👌
+                </p>
+
+                <div class="product-tag">
+                    <span class="tag-color brown"></span>
+                    MOON
+                </div>
+
+            </article>
+
+
+            <!-- CARD 3 -->
+            <article class="review-card">
+
+                <img
+                    class="review-image"
+                    src="img/r3.jpg"
+                    alt="Green lenses"
+                >
+
+                <div class="rating">
+                    ★ ★ ★ ★ <span class="empty">★</span>
+                </div>
+
+                <div class="customer">
+
+                    <img
+                        src="img/avatar-68.jpg"
+                        alt=""
+                    >
+
+                    <div class="customer-info">
+
+                        <div class="customer-name">
+                            Rania Salah
+                        </div>
+
+                        <div class="date">
+                            28 Jul 2025
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <p class="review-text">
+                    مريحة جداً في العين وما تسبب لي
+                    <br>
+                    أي إزعاج. اللون جميل ويعطي لمسة ناعمة 💜
+                </p>
+
+                <div class="product-tag">
+                    <span class="tag-color green"></span>
+                    FIDDA
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+
+    <!-- DOTS -->
+    <div class="dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+    </div>
+
+</section>
+
+
+<!-- BANNER AFTER REVIEWS -->
+
+<section class="parallax-bg reviews-banner">
+
+    <div class="overlay-text">
+        <!-- لو تبي كلام فوق الصورة حطيه هنا -->
+    </div>
+
+</section>
+
+
+<!-- BOOKING SECTION -->
+
+<section class="booking" id="booking">
+
+    <div class="booking-card">
+
+        <!-- LEFT SIDE -->
+        <div class="booking-intro">
+
+            <span class="booking-small">YOUR NEXT LOOK</span>
+
+            <h2>
+                Your Lens
+                <span>Date</span>
+            </h2>
+
+            <p>
+                اختاري موعدك وخلي إطلالتك تبدأ من هنا.
+                احنا نهتم بالتفاصيل، وإنتِ استمتعي بالنتيجة.
+            </p>
+
+            <div class="booking-note">
+                <span>✦</span>
+                Your perfect look is one booking away.
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT SIDE -->
+        <div class="booking-form">
+
+            <div class="form-title">
+                Book Your Appointment
+            </div>
+
+            <div class="input-row">
+
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Your name">
+                </div>
+
+                <div class="input-group">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="+218">
+                </div>
+
+            </div>
+
+
+            <div class="input-row">
+
+                <div class="input-group">
+                    <label>Choose Date</label>
+                    <input type="date">
+                </div>
+
+                <div class="input-group">
+                    <label>Choose Time</label>
+                    <input type="time">
+                </div>
+
+            </div>
+
+
+            <div class="input-group full">
+
+                <label>What's the occasion?</label>
+
+                <select>
+                    <option value="">Choose your occasion</option>
+                    <option>Wedding</option>
+                    <option>Engagement</option>
+                    <option>Party</option>
+                    <option>Photoshoot</option>
+                    <option>Everyday Look</option>
+                    <option>Something Special</option>
+                </select>
+
+            </div>
+
+
+            <div class="input-group full">
+
+                <label>Tell us your lens vibe</label>
+
+                <textarea
+                    placeholder="Natural, bold, dreamy..."
+                    rows="3"></textarea>
+
+            </div>
+
+
+            <button type="button" class="booking-btn">
+                Reserve My Lens Date
+                <span>→</span>
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>
