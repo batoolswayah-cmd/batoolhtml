@@ -1427,7 +1427,7 @@ body:has(.booking-section) {
     min-height: 10rem;
     max-height: 14rem;
 
-    background-attachment: scroll;
+   background-attachment: fixed;
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
