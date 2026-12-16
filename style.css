@@ -1337,100 +1337,50 @@ body:has(.booking-section) {
 /* ================= MOBILE REFINEMENTS (<=600px) ================= */
 @media screen and (max-width: 37.5rem) {
 
-    html,
-    body {
-        overflow-x: hidden;
-    }
-
+    /* HEADER */
     .top {
-        min-height: 0;
-        height: auto;
-        padding: .6rem .9rem;
-        gap: .5rem;
-        flex-wrap: nowrap;
-    }
-
-    .logo {
-        order: 1;
-        flex: 0 0 auto;
+        height: 7vh;
+        padding: 0 3%;
     }
 
     .logo h1 {
-        font-size: clamp(1.35rem, 6vw, 1.8rem);
-        letter-spacing: .08rem;
-        white-space: nowrap;
+        font-size: 6vw;
     }
 
     .logo p {
-        font-size: clamp(.6rem, 1.6vw, .75rem);
-        letter-spacing: .08rem;
-        margin-top: .15rem;
-        white-space: nowrap;
-    }
-
-    .icons {
-        order: 0;
-        gap: .4rem;
+        font-size: 2vw;
     }
 
     .icons span,
     .icons label {
-        font-size: clamp(1.05rem, 3.6vw, 1.35rem);
-        margin-right: 0;
-    }
-
-    .search {
-        order: 2;
+        font-size: 4vw;
     }
 
     .search input {
-        width: clamp(5.8rem, 28vw, 9rem);
-        height: 2.75rem;
-        border-radius: 1.4rem;
-        padding: 0 .9rem;
-        font-size: clamp(.82rem, 2.6vw, .95rem);
-    }
-
-    .search input:hover,
-    .search input:focus {
-        width: clamp(7rem, 32vw, 10rem);
-        box-shadow: 0 0 .8rem #ffc6d8;
+        width: 18vw;
+        height: 3.5vh;
+        font-size: 2.5vw;
     }
 
     nav {
-        gap: clamp(.45rem, 3vw, .9rem);
-        padding: .4rem 0;
-        flex-wrap: nowrap;
-        justify-content: flex-start;
-        overflow-x: auto;
-        scrollbar-width: none;
-        -webkit-overflow-scrolling: touch;
-    }
-
-    nav::-webkit-scrollbar {
-        display: none;
+        gap: 4%;
+        padding: 2% 0;
     }
 
     nav a {
-        display: inline-flex;
-        align-items: center;
-        min-height: 2.75rem;
-        font-size: clamp(.8rem, 2.7vw, .98rem);
-        letter-spacing: .02rem;
-        padding: .15rem .2rem;
-        white-space: nowrap;
+        font-size: 2.5vw;
     }
 
+    /* HERO */
     .hero {
-        height: 78vh;
-        min-height: 24rem;
+        height: 75vh;
     }
 
+    /* ABOUT */
     .about {
         flex-direction: column;
-        min-height: auto;
-        padding: clamp(2rem, 10vw, 3.5rem) clamp(1rem, 5vw, 1.75rem);
-        gap: clamp(1.5rem, 6vw, 2.5rem);
+        padding: 8% 5%;
+        gap: 4%;
     }
 
     .about-model,
@@ -1439,683 +1389,133 @@ body:has(.booking-section) {
     }
 
     .about-model {
-        height: clamp(14rem, 52vw, 22rem);
-    }
-
-    .about-text {
-        text-align: center;
+        height: 45vh;
     }
 
     .about-text span {
-        font-size: clamp(1.45rem, 6vw, 1.9rem);
-        letter-spacing: .12rem;
-        margin-bottom: .8rem;
+        font-size: 6vw;
     }
 
-    .about-text p,
+    .about-text p {
+        font-size: 3.5vw;
+    }
+
     .about-text a {
-        font-size: clamp(.95rem, 3vw, 1.1rem);
-        line-height: 1.9;
+        font-size: 3.5vw;
     }
 
     .about-text img,
     .lens-img {
-        height: clamp(12rem, 42vw, 18rem);
+        height: clamp(9rem, 32vw, 13rem);
+        max-width: 100%;
+        object-fit: cover;
         border-radius: .8rem;
         margin-top: .8rem;
     }
 
+    /* BANNERS */
     .banner {
-        height: 52vh;
-        min-height: 16rem;
+        height: 34vh;
+        min-height: 11rem;
+        max-height: 16rem;
     }
 
-    /* PARALLAX IMAGE MOVEMENT */
-
+    /* PARALLAX */
     .parallax-bg {
-        min-height: 52vh;
+        width: 100%;
+        height: 34vh;
+        min-height: 11rem;
+        max-height: 16rem;
+
         background-attachment: fixed;
-        background-position: center;
-        background-size: cover;
-    }
+        background-position: center center;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
 
-    .banner h1,
-    .overlay-text h1 {
-        font-size: clamp(1.8rem, 8vw, 2.8rem);
-    }
-
-    .overlay-text p {
-        font-size: clamp(.9rem, 3vw, 1.1rem);
-    }
-
-    /* PRODUCTS */
-
-    .products {
-        padding: clamp(2rem, 9vw, 3rem) clamp(.9rem, 5vw, 1.5rem);
-    }
-
-    .products-title {
-        margin-bottom: clamp(1.2rem, 7vw, 2rem);
-    }
-
-    .products-title span {
-        font-size: clamp(1.6rem, 7vw, 2.3rem);
-        letter-spacing: .12rem;
-    }
-
-    .products-track {
         display: flex;
-        flex-direction: row;
-        align-items: stretch;
-        justify-content: flex-start;
-        gap: 4vw;
-        width: 100%;
-        padding: .8rem 2vw 1.5rem;
-        overflow-x: auto;
-        overflow-y: hidden;
-        scroll-behavior: smooth;
-        -webkit-overflow-scrolling: touch;
-        scrollbar-width: none;
-    }
-
-    .products-track::-webkit-scrollbar {
-        display: none;
-    }
-
-    .product-card {
-        flex: 0 0 65%;
-        width: 65%;
-        max-width: 65%;
-    }
-
-    .product-img {
-        width: 100%;
-        height: clamp(13rem, 65vw, 20rem);
-        border-radius: 48% 52% 55% 45% / 45% 48% 52% 55%;
-        box-shadow: 0 .8rem 1.8rem rgba(255, 198, 216, .22);
-    }
-
-    .product-card h3 {
-        font-size: clamp(1.15rem, 5vw, 1.45rem);
-        margin-top: .7rem;
-    }
-
-    .product-card p,
-    .price-cart span {
-        font-size: clamp(.88rem, 3.4vw, 1.02rem);
-    }
-
-    .cart-icon {
-        font-size: clamp(1.2rem, 4.6vw, 1.5rem);
-    }
-
-    /* REVIEWS */
-
-    .reviews {
-        padding: clamp(1.8rem, 7vw, 2.8rem) clamp(.9rem, 4vw, 1.4rem) clamp(2rem, 8vw, 3rem);
-        overflow: hidden;
-    }
-
-    .main-title {
-        font-size: clamp(1.7rem, 7vw, 2.4rem);
-    }
-
-    .arabic-title {
-        font-size: clamp(.9rem, 3vw, 1.1rem);
-        margin-bottom: .4rem;
-    }
-
-    .description {
-        font-size: clamp(.85rem, 2.7vw, 1rem);
-        line-height: 1.8;
-    }
-
-    .section-heading {
-        gap: clamp(.5rem, 3vw, 1rem);
-        margin: clamp(.8rem, 3vw, 1.2rem) 0;
-    }
-
-    .script-title {
-        font-size: clamp(1.7rem, 6vw, 2.4rem);
-    }
-
-    .more-link,
-    .write-review {
-        font-size: clamp(.85rem, 2.7vw, 1rem);
-        gap: .4rem;
-    }
-
-    .more-link span {
-        font-size: clamp(1rem, 4vw, 1.3rem);
-    }
-
-    .reels-container {
-        display: flex;
-        justify-content: flex-start;
+        justify-content: center;
         align-items: center;
-        overflow-x: auto;
-        overflow-y: hidden;
-        gap: clamp(.8rem, 4vw, 1.4rem);
-        padding: clamp(1.2rem, 6vw, 2rem) clamp(.6rem, 3vw, 1rem);
-        perspective: 70rem;
-        scroll-behavior: smooth;
-        -webkit-overflow-scrolling: touch;
-        scrollbar-width: none;
     }
 
-    .reels-container::-webkit-scrollbar {
-        display: none;
-    }
-
-    .reel {
-        position: relative;
-        flex: 0 0 68%;
-        height: clamp(15rem, 92vw, 26rem);
-        border-radius: 1.2rem;
-        opacity: 1;
-        transform: scale(.94);
-        transition: transform .5s ease;
-    }
-
-    .reel:nth-child(1),
-    .reel:nth-child(2),
-    .reel:nth-child(3),
-    .reel:nth-child(4),
-    .reel:nth-child(5) {
-        transform: scale(.94);
-    }
-
-    .reel:nth-child(3) {
-        transform: scale(1);
-        opacity: 1;
-    }
-
-    .reel:active {
-        transform: scale(.96);
-    }
-
-    .duration {
-        position: absolute;
-        z-index: 4;
-        bottom: 4%;
-        left: 4%;
-        color: #fff;
-        font-size: clamp(.75rem, 2.6vw, .9rem);
-        text-shadow: 0 1px 4px rgba(0, 0, 0, .45);
-    }
-
-    .reviews-title-box {
-        gap: clamp(.5rem, 2vw, .8rem);
-    }
-
-    .comment-icon {
-        font-size: clamp(1rem, 4vw, 1.3rem);
-    }
-
-    /* REVIEW CARDS - HORIZONTAL SCROLL */
-
-    .review-cards {
-        display: flex;
-        flex-direction: row;
-        flex-wrap: nowrap;
-        justify-content: flex-start;
-        align-items: stretch;
-        gap: 4vw;
-        width: 100%;
-        overflow-x: auto;
-        overflow-y: hidden;
-        padding: 1rem 2vw 1.5rem;
-        scroll-behavior: smooth;
-        -webkit-overflow-scrolling: touch;
-        scrollbar-width: none;
-    }
-
-    .review-cards::-webkit-scrollbar {
-        display: none;
-    }
-
-    .review-card {
-        display: flex;
-        flex-direction: column;
-        flex: 0 0 85%;
-        width: 85%;
-        min-width: 85%;
-        max-width: 85%;
-        min-height: auto;
-        padding: clamp(.9rem, 4vw, 1.3rem);
-        border-radius: 1rem;
-        border-width: .5px;
-        box-shadow: 0 .4rem 1rem rgba(67, 46, 58, .04);
-        box-sizing: border-box;
-    }
-
-    .review-image {
-        height: clamp(10rem, 48vw, 15rem);
-        border-radius: .8rem;
-    }
-
-    .rating {
-        font-size: clamp(1rem, 4vw, 1.2rem);
-        gap: .15rem;
-        margin-top: .6rem;
-    }
-
-    .customer img {
-        width: clamp(2.4rem, 9vw, 3.2rem);
-        height: clamp(2.4rem, 9vw, 3.2rem);
-    }
-
-    .customer-name {
-        font-size: clamp(.9rem, 3vw, 1.05rem);
-    }
-
-    .date {
-        font-size: clamp(.78rem, 2.5vw, .92rem);
-        margin-top: .15rem;
-    }
-
-    .review-text {
-        min-height: auto;
-        font-size: clamp(.95rem, 3vw, 1.1rem);
-        line-height: 1.9;
-        margin: clamp(.8rem, 3vw, 1.1rem) 0;
-    }
-
-    .product-tag {
-        font-size: clamp(.78rem, 2.5vw, .92rem);
-        padding: .45rem .8rem;
-        border-radius: 1rem;
-        gap: .4rem;
-    }
-
-    .tag-color {
-        width: .85rem;
-        height: .85rem;
-        border: .5px solid #d6d0cc;
-        box-shadow: inset 0 .3rem .6rem rgba(0, 0, 0, .12);
-    }
-
-    .dots {
-        gap: .6rem;
-        margin-top: clamp(.8rem, 3vw, 1.2rem);
-    }
-
-    .dot {
-        width: .7rem;
-        height: .7rem;
-    }
-
-    /* BOOKING - REDUCED HEIGHT */
-
-    .booking {
-        padding: 1.2rem .8rem;
-    }
-
-    .booking-card {
-        width: 90%;
-        max-width: 90%;
-        margin: auto;
-        grid-template-columns: 1fr;
-        border-radius: 1rem;
-        box-shadow: 0 .6rem 1.5rem rgba(70, 45, 40, .08);
-    }
-
-    .booking-intro {
-        padding: .8rem 1.1rem;
-    }
-
-    .booking-small {
-        font-size: clamp(.72rem, 2.3vw, .85rem);
-        letter-spacing: .1rem;
-        margin-bottom: .35rem;
-    }
-
-    .booking-intro h2 {
-        font-size: clamp(1.5rem, 6.5vw, 2.1rem);
-        margin: 0 0 .35rem;
-    }
-
-    .booking-intro h2 span {
-        font-size: clamp(1.7rem, 7vw, 2.4rem);
-    }
-
-    .booking-intro p {
-        max-width: 100%;
-        font-size: clamp(.82rem, 2.8vw, .98rem);
-        line-height: 1.6;
-    }
-
-    .booking-note {
-        margin-top: .4rem;
-        font-size: clamp(.78rem, 2.5vw, .9rem);
-    }
-
-    .booking-form {
-        padding: .8rem 1.1rem 1rem;
-    }
-
-    .form-title {
-        font-size: clamp(1.05rem, 4.5vw, 1.4rem);
-        margin-bottom: .5rem;
-    }
-
-    .form-title span {
-        font-size: clamp(.7rem, 2.3vw, .85rem);
-        margin-right: .35rem;
-    }
-
-    .input-row {
-        grid-template-columns: 1fr;
-        gap: 0;
-    }
-
-    .input-group {
-        margin-bottom: .5rem;
-    }
-
-    .input-group label {
-        font-size: clamp(.82rem, 2.7vw, .95rem);
-        margin-bottom: .15rem;
-    }
-
-    .input-group input,
-    .input-group select,
-    .input-group textarea {
-        font-size: clamp(.88rem, 2.8vw, 1rem);
-        padding: .4rem .3rem;
-        border-bottom-width: 1px;
-    }
-
-    .input-group textarea {
-        height: auto;
-        min-height: 2.8rem;
-        line-height: 1.5;
-        padding-bottom: .3rem;
-    }
-
-    .booking-btn {
-        margin-top: .3rem;
-        font-size: clamp(.9rem, 3vw, 1.02rem);
-        padding: .65rem 1rem;
-        border-radius: 999px;
-        min-height: 2.5rem;
-    }
-
-    .booking-btn span {
-        font-size: clamp(.95rem, 3.5vw, 1.15rem);
-        margin-left: .4rem;
-    }
-
-    /* ACCOUNT */
-
-    .account-box {
-        width: 88%;
-        max-width: 24rem;
-        max-height: calc(100vh - 1.5rem);
-        overflow-y: auto;
-        overscroll-behavior: contain;
-        padding: 7% 6%;
-        border-radius: 1.4rem;
-    }
-
-    .account-box h2 {
-        font-size: clamp(1.25rem, 6vw, 1.6rem);
-        margin-bottom: 8%;
-    }
-
-    .account-box input {
-        min-height: 3rem;
-        margin-bottom: 5%;
-        border-radius: .9rem;
-        font-size: clamp(.95rem, 3.6vw, 1.05rem);
-        padding: 0 4%;
-    }
-
-    .account-box button {
-        min-height: 3rem;
-        border-radius: .9rem;
-        font-size: clamp(.95rem, 3.6vw, 1.05rem);
-        margin-top: 4%;
-    }
-
-    #account-message {
-        font-size: clamp(.82rem, 3vw, .95rem);
-        min-height: 1.2em;
-    }
-}
-
-
-/* ================= SHORT LANDSCAPE REFINEMENTS ================= */
-@media screen and (orientation: landscape) and (max-height: 32rem) and (max-width: 60rem) {
-
-    html,
-    body {
-        overflow-x: hidden;
-    }
-
-    .top {
-        min-height: 0;
-        height: auto;
-        padding: .5rem .8rem;
-        gap: .4rem;
-        flex-wrap: nowrap;
-    }
-
-    .logo {
-        flex: 0 0 auto;
-    }
-
-    .logo h1 {
-        font-size: clamp(1.2rem, 3vw, 1.6rem);
-        white-space: nowrap;
-    }
-
-    .logo p {
-        font-size: clamp(.6rem, 1.2vw, .75rem);
-        letter-spacing: .08rem;
-        margin-top: .1rem;
-        white-space: nowrap;
-    }
-
-    .icons {
-        gap: .35rem;
-    }
-
-    .icons span,
-    .icons label {
-        font-size: clamp(.95rem, 1.8vw, 1.2rem);
-        margin-right: 0;
-    }
-
-    .search input {
-        width: clamp(7rem, 12vw, 10rem);
-        height: 2.4rem;
-        border-radius: 1.2rem;
-        padding: 0 .8rem;
-        font-size: clamp(.8rem, 1.2vw, .95rem);
-    }
-
-    .search input:hover,
-    .search input:focus {
-        width: clamp(8rem, 14vw, 11rem);
-    }
-
-    nav {
-        gap: clamp(.4rem, 1.5vw, .8rem);
-        padding: .35rem 0;
-    }
-
-    nav a {
-        font-size: clamp(.85rem, 1.4vw, 1rem);
-        min-height: 2.5rem;
-        letter-spacing: .02rem;
-    }
-
-    .hero {
-        height: 100vh;
-        min-height: 18rem;
-    }
-
-    .about {
-        flex-direction: row;
-        min-height: auto;
-        padding: clamp(1rem, 4vw, 2rem) clamp(.8rem, 3vw, 1.5rem);
-        gap: clamp(1rem, 4vw, 2rem);
-    }
-
-    .about-model {
-        width: 42%;
-        height: clamp(12rem, 62vh, 20rem);
-    }
-
-    .about-text {
-        width: 58%;
-        text-align: left;
-    }
-
-    .about-text span {
-        font-size: clamp(1.2rem, 3vw, 1.8rem);
-        margin-bottom: .6rem;
-    }
-
-    .about-text p,
-    .about-text a {
-        font-size: clamp(.9rem, 1.6vw, 1.05rem);
-        line-height: 1.8;
-    }
-
-    .about-text img,
-    .lens-img {
-        height: clamp(8rem, 42vh, 14rem);
-        margin-top: .6rem;
-    }
-
-    .banner {
-        height: 46vh;
-        min-height: 12rem;
-    }
-
-    /* PARALLAX IMAGE MOVEMENT */
-
-    .parallax-bg {
-        min-height: 46vh;
-        background-attachment: fixed;
-        background-position: center;
-        background-size: cover;
-    }
-
-    .banner h1,
     .overlay-text h1 {
-        font-size: clamp(1.5rem, 5vw, 2.2rem);
+        font-size: 8vw;
     }
 
     .overlay-text p {
-        font-size: clamp(.85rem, 2vw, 1rem);
+        font-size: 3vw;
     }
 
     /* PRODUCTS */
-
     .products {
-        padding: clamp(1.2rem, 5vw, 2rem) clamp(.8rem, 3vw, 1.5rem);
-    }
-
-    .products-title {
-        margin-bottom: clamp(.8rem, 4vw, 1.5rem);
+        padding: 7% 4%;
     }
 
     .products-title span {
-        font-size: clamp(1.4rem, 4vw, 2rem);
-    }
-
-    .products-track {
-        display: flex;
-        flex-direction: row;
-        align-items: stretch;
-        gap: clamp(.8rem, 2vw, 1.2rem);
-        overflow-x: auto;
-        overflow-y: hidden;
-        scrollbar-width: none;
-        -webkit-overflow-scrolling: touch;
-    }
-
-    .products-track::-webkit-scrollbar {
-        display: none;
+        font-size: 7vw;
     }
 
     .product-card {
-        flex: 0 0 30%;
+        flex: 0 0 45%;
     }
 
     .product-img {
-        height: clamp(11rem, 58vh, 18rem);
+        height: 55vw;
     }
 
     .product-card h3 {
-        font-size: clamp(1rem, 1.8vw, 1.25rem);
-        margin-top: .5rem;
+        font-size: 4vw;
     }
 
     .product-card p,
     .price-cart span {
-        font-size: clamp(.85rem, 1.4vw, 1rem);
+        font-size: 3.5vw;
     }
 
     .cart-icon {
-        font-size: clamp(1.05rem, 1.8vw, 1.3rem);
+        font-size: 5vw;
+    }
+
+    .arrow {
+        width: 8vw;
+        height: 8vw;
+        font-size: 5vw;
     }
 
     /* REVIEWS */
-
-    .reviews {
-        padding: clamp(1rem, 4vw, 1.8rem) clamp(.8rem, 3vw, 1.4rem);
-    }
-
     .main-title {
-        font-size: clamp(1.5rem, 4vw, 2.2rem);
+        font-size: 7vw;
     }
 
     .arabic-title {
-        font-size: clamp(.85rem, 1.6vw, 1rem);
+        font-size: 3.5vw;
     }
 
     .description {
-        font-size: clamp(.82rem, 1.4vw, .95rem);
-        line-height: 1.7;
+        font-size: 3vw;
     }
 
     .script-title {
-        font-size: clamp(1.4rem, 3.5vw, 2rem);
+        font-size: 6vw;
     }
 
     .more-link,
     .write-review {
-        font-size: clamp(.82rem, 1.4vw, .95rem);
+        font-size: 3vw;
     }
 
-    .more-link span {
-        font-size: clamp(.95rem, 1.8vw, 1.15rem);
-    }
-
+    /* REELS */
     .reels-container {
         justify-content: flex-start;
         overflow-x: auto;
-        overflow-y: hidden;
-        gap: clamp(.6rem, 2vw, 1rem);
-        padding: clamp(.8rem, 3vw, 1.4rem) clamp(.5rem, 2vw, .9rem);
-        scrollbar-width: none;
-        -webkit-overflow-scrolling: touch;
-    }
-
-    .reels-container::-webkit-scrollbar {
-        display: none;
+        perspective: none;
+        padding: 5% 0;
     }
 
     .reel {
-        flex: 0 0 24%;
-        height: clamp(12rem, 82vh, 24rem);
-        border-radius: 1rem;
+        flex: 0 0 65%;
+        height: 65vw;
+        transform: none;
         opacity: 1;
-        transform: scale(.96);
     }
 
     .reel:nth-child(1),
@@ -2123,206 +1523,53 @@ body:has(.booking-section) {
     .reel:nth-child(3),
     .reel:nth-child(4),
     .reel:nth-child(5) {
-        transform: scale(.96);
+        transform: none;
     }
 
-    .reel:nth-child(3) {
-        transform: scale(1);
-    }
-
-    .duration {
-        font-size: clamp(.7rem, 1.4vw, .85rem);
-    }
-
-    .review-cards {
-        display: flex;
-        flex-direction: row;
-        flex-wrap: nowrap;
-        gap: .8rem;
-        overflow-x: auto;
-        overflow-y: hidden;
-        scrollbar-width: none;
-        -webkit-overflow-scrolling: touch;
-    }
-
-    .review-cards::-webkit-scrollbar {
-        display: none;
-    }
-
+    /* REVIEW CARDS */
     .review-card {
-        flex: 0 0 48%;
-        min-height: 0;
-        padding: clamp(.8rem, 2vw, 1.1rem);
-        border-radius: .9rem;
+        flex: 0 0 85%;
+        min-height: auto;
+        padding: 5%;
     }
 
     .review-image {
-        height: clamp(7rem, 34vh, 11rem);
-        border-radius: .6rem;
+        height: 45vw;
     }
 
     .rating {
-        font-size: clamp(.9rem, 1.5vw, 1.1rem);
-        gap: .12rem;
-        margin-top: .5rem;
+        font-size: 4vw;
     }
 
     .customer img {
-        width: clamp(2rem, 4vw, 2.6rem);
-        height: clamp(2rem, 4vw, 2.6rem);
+        width: 10vw;
+        height: 10vw;
     }
 
     .customer-name {
-        font-size: clamp(.82rem, 1.3vw, .98rem);
+        font-size: 3.5vw;
     }
 
     .date {
-        font-size: clamp(.72rem, 1.1vw, .85rem);
+        font-size: 2.8vw;
     }
 
     .review-text {
-        min-height: 0;
-        font-size: clamp(.88rem, 1.5vw, 1.02rem);
-        line-height: 1.8;
-        margin: clamp(.6rem, 1.5vw, .9rem) 0;
+        font-size: 3.5vw;
+        min-height: auto;
     }
 
     .product-tag {
-        font-size: clamp(.75rem, 1.2vw, .9rem);
-        padding: .4rem .7rem;
-        border-radius: .9rem;
+        font-size: 3vw;
     }
 
     .tag-color {
-        width: .8rem;
-        height: .8rem;
+        width: 4vw;
+        height: 4vw;
     }
 
     .dot {
-        width: .6rem;
-        height: .6rem;
-    }
-
-    /* BOOKING - COMPACT LANDSCAPE */
-
-    .booking {
-        padding: .8rem 1rem;
-    }
-
-    .booking-card {
-        width: 90%;
-        max-width: 90%;
-        margin: auto;
-        grid-template-columns: 1fr;
-        border-radius: .9rem;
-        box-shadow: 0 .5rem 1.2rem rgba(70, 45, 40, .08);
-    }
-
-    .booking-intro {
-        padding: .6rem 1rem;
-    }
-
-    .booking-small {
-        font-size: clamp(.7rem, 1.1vw, .82rem);
-        margin-bottom: .25rem;
-    }
-
-    .booking-intro h2 {
-        font-size: clamp(1.2rem, 2.5vw, 1.7rem);
-        margin: 0 0 .25rem;
-    }
-
-    .booking-intro h2 span {
-        font-size: clamp(1.4rem, 2.8vw, 1.9rem);
-    }
-
-    .booking-intro p {
-        font-size: clamp(.8rem, 1.3vw, .95rem);
-        line-height: 1.5;
-    }
-
-    .booking-note {
-        margin-top: .3rem;
-        font-size: clamp(.72rem, 1.1vw, .85rem);
-    }
-
-    .booking-form {
-        padding: .6rem 1rem .8rem;
-    }
-
-    .form-title {
-        font-size: clamp(1.05rem, 2vw, 1.4rem);
-        margin-bottom: .5rem;
-    }
-
-    .form-title span {
-        font-size: clamp(.68rem, 1vw, .82rem);
-    }
-
-    .input-group {
-        margin-bottom: .45rem;
-    }
-
-    .input-group label {
-        font-size: clamp(.8rem, 1.3vw, .95rem);
-        margin-bottom: .15rem;
-    }
-
-    .input-group input,
-    .input-group select,
-    .input-group textarea {
-        font-size: clamp(.85rem, 1.3vw, .98rem);
-        padding: .4rem .3rem;
-        border-bottom-width: 1px;
-    }
-
-    .input-group textarea {
-        min-height: 2.8rem;
-    }
-
-    .booking-btn {
-        font-size: clamp(.85rem, 1.3vw, .98rem);
-        padding: .6rem 1rem;
-        min-height: 2.5rem;
-        margin-top: .3rem;
-        border-radius: 999px;
-    }
-
-    .booking-btn span {
-        font-size: clamp(.9rem, 1.5vw, 1.1rem);
-    }
-
-    /* ACCOUNT */
-
-    .account-box {
-        width: 88%;
-        max-width: 26rem;
-        max-height: calc(100vh - 1rem);
-        overflow-y: auto;
-        overscroll-behavior: contain;
-        padding: 5%;
-        border-radius: 1.2rem;
-    }
-
-    .account-box h2 {
-        font-size: clamp(1.2rem, 3vw, 1.6rem);
-        margin-bottom: 6%;
-    }
-
-    .account-box input {
-        min-height: 2.8rem;
-        margin-bottom: 4%;
-        border-radius: .8rem;
-        font-size: clamp(.9rem, 1.5vw, 1.05rem);
-    }
-
-    .account-box button {
-        min-height: 2.8rem;
-        border-radius: .8rem;
-        font-size: clamp(.9rem, 1.5vw, 1.05rem);
-    }
-
-    #account-message {
-        font-size: clamp(.78rem, 1.3vw, .92rem);
+        width: 2vw;
+        height: 2vw;
     }
 }
