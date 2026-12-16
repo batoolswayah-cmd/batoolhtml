@@ -1427,10 +1427,20 @@ body:has(.booking-section) {
     min-height: 10rem;
     max-height: 14rem;
 
-   background-attachment: fixed;
+    position: sticky;
+    top: 0;
+    z-index: 0;
+
+    background-attachment: scroll;
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
+}
+    .products,
+.reviews,
+.booking {
+    position: relative;
+    z-index: 1;
 }
 
     .overlay-text h1 {
